@@ -1,0 +1,8 @@
+[
+null,
+{"id":1,"battlerName":"幽香03","characterIndex":0,"characterName":"幽香01","classId":1,"equips":[],"faceIndex":0,"faceName":"","traits":[],"initialLevel":99,"maxLevel":99,"name":"Kazami Yuuka","nickname":"119 S","note":"","profile":"Một Youkai với sức mạnh to lớn. Ngoài ra bộ ngực và \ncặp mông của cô ta cũng rất lớn."},
+{"id":2,"battlerName":"里人03","characterIndex":0,"characterName":"里人01","classId":2,"equips":[],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"Satobito","nickname":"Phàm Nhân","note":"","profile":"Một người phàm trần có thể nhìn thấy những thứ mà \nngười khác không thể."},
+{"id":3,"battlerName":"","characterIndex":0,"characterName":"character6","classId":4,"equips":[],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"Traveler","nickname":"","note":"","profile":""},
+{"id":4,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""},
+{"id":5,"battlerName":"","characterIndex":0,"characterName":"","classId":1,"equips":[],"faceIndex":0,"faceName":"","traits":[],"initialLevel":1,"maxLevel":99,"name":"","nickname":"","note":"","profile":""}
+]
