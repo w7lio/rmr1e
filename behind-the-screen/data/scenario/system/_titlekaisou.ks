@@ -1,0 +1,5 @@
+[preload  storage="./data/bgimage/自室　夜.png"  ]
+[preload  storage="./data/fgimage/default/タイトルへ.png"  ]
+[preload  storage="./data/bgimage/スクリーンショット_2025-08-03_140041.png"  ]
+[preload  storage="./data/fgimage/chara/4/スマホ大　無.png"  ]
+[return]

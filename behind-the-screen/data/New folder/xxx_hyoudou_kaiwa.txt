@@ -1,0 +1,807 @@
+[_tb_system_call storage=system/_xxx_hyoudou_kaiwa.ks]
+
+*♡戻
+
+[chara_show  name="氷堂柊"  time="1000"  wait="true"  storage="chara/2/通常.png"  width="443"  height="793"  left="391"  top="-53"  reflect="false"  ]
+[chara_mod  name="スマホ"  time="150"  cross="true"  storage="chara/4/無_(1).png"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*進"  cond="f.はーと開放==''"  ]
+[chara_mod  name="スマホ"  time="300"  cross="true"  storage="chara/4/♡_(1).png"  ]
+[clickable  storage="xxx_hyoudou_kaiwa.ks"  x="504"  y="114"  width="271"  height="647"  target="*♡選択無し"  _clickable_img="スクリーンショット_2025-06-23_061125.png"  ]
+[clickable  storage="xxx_hyoudou_kaiwa.ks"  x="1050"  y="414"  width="163"  height="215"  target="*♡"  _clickable_img="スクリーンショット_2025-06-24_030843.png"  ]
+[s  ]
+*♡
+
+[clickable  storage="xxx_hyoudou_kaiwa.ks"  x="-11"  y="-5"  width="1301"  height="748"  target="*♡戻"  _clickable_img=""  ]
+[chara_mod  name="スマホ"  time="600"  cross="false"  storage="chara/4/スマホ大　無.png"  ]
+[clickable  storage="xxx_hyoudou_kaiwa.ks"  x="1008"  y="615"  width="86"  height="49"  target="*♡２"  _clickable_img="スクリーンショット_2025-06-23_061125.png"  ]
+*kbm1
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*hbm1"  cond="f.kbm1==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*kbm1o"  graphic="TK/フェラ　ｍ.png"  width="74"  height="95"  x="934"  y="252"  _clickable_img=""  name="img_14"  ]
+*hbm1
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*tbm1"  cond="f.hbm1==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*hbm1o"  graphic="TH/フェラm.png"  width="74"  height="95"  x="1018"  y="251"  _clickable_img=""  name="img_17"  ]
+*tbm1
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*kbm2"  cond="f.tbm1==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*tbm1o"  graphic="TT/フェラｍ.png"  width="74"  height="95"  x="1102"  y="251"  _clickable_img=""  name="img_20"  ]
+*kbm2
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*hbm2"  cond="f.kbm2==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*kbm2o"  graphic="TK/おまけ２　ｍ.png"  width="74"  height="95"  x="934"  y="359"  _clickable_img=""  name="img_23"  ]
+*hbm2
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*tbm2"  cond="f.hbm2==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*hbm2o"  graphic="TH/おまけ.png"  width="74"  height="95"  x="1018"  y="358"  _clickable_img=""  name="img_26"  ]
+*tbm2
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*kbm3"  cond="f.tbm2==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*tbm2o"  graphic="TT/おまけ２　ｍ.png"  width="74"  height="95"  x="1102"  y="359"  _clickable_img=""  name="img_29"  ]
+*kbm3
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*hbm3"  cond="f.kbm3==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*kbm3o"  graphic="TK/おまけ　ｍ.png"  width="74"  height="95"  x="933"  y="467"  _clickable_img=""  name="img_32"  ]
+*hbm3
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*tbm3"  cond="f.hbm3==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*hbm3o"  graphic="TH/h1.png"  width="74"  height="95"  x="1018"  y="466"  _clickable_img=""  name="img_35"  ]
+*tbm3
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*停止"  cond="f.tbm3==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*tbm3o"  graphic="TT/おまけｍ.png"  width="74"  height="95"  x="1103"  y="466"  _clickable_img=""  name="img_38"  ]
+*停止
+
+[s  ]
+*♡２
+
+[cm  ]
+[clickable  storage="xxx_hyoudou_kaiwa.ks"  x="-11"  y="-5"  width="1301"  height="748"  target="*♡戻"  _clickable_img=""  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*NO無修正"  cond="f.無修正開放==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*モザイク解禁"  graphic="モザイク解禁_(1).png"  width="167"  height="78"  x="975"  y="481"  _clickable_img=""  name="img_45"  ]
+*NO無修正
+
+[clickable  storage="xxx_hyoudou_kaiwa.ks"  x="1008"  y="615"  width="86"  height="49"  target="*♡"  _clickable_img="スクリーンショット_2025-06-23_061125.png"  ]
+*kbm4
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*hbm4"  cond="f.kbm4==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*kbm4o"  graphic="TK/最中_m.png"  width="74"  height="95"  x="934"  y="252"  _clickable_img=""  name="img_50"  ]
+*hbm4
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*tbm4"  cond="f.hbm4==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*hbm4o"  graphic="TH/最中m.png"  width="74"  height="95"  x="1018"  y="251"  _clickable_img=""  name="img_53"  ]
+*tbm4
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*kbm5"  cond="f.tbm4==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*tbm4o"  graphic="TT/最中m.png"  width="74"  height="95"  x="1102"  y="251"  _clickable_img=""  name="img_56"  ]
+*kbm5
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*hbm5"  cond="f.kbm5==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*kbm5o"  graphic="TK/事後ｍ.png"  width="74"  height="95"  x="934"  y="359"  _clickable_img=""  name="img_59"  ]
+*hbm5
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*tmb5"  cond="f.hbm5==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*hbm5o"  graphic="TH/事後ｍ.png"  width="74"  height="95"  x="1018"  y="359"  _clickable_img=""  name="img_62"  ]
+*tmb5
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*停止２"  cond="f.tbm5==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*tbm5o"  graphic="TT/事後　ｍ.png"  width="74"  height="95"  x="1102"  y="359"  _clickable_img=""  name="img_65"  ]
+*停止２
+
+[s  ]
+*モザイク解禁
+
+[cm  ]
+[clickable  storage="xxx_hyoudou_kaiwa.ks"  x="-11"  y="-5"  width="1301"  height="748"  target="*♡戻"  _clickable_img=""  ]
+[clickable  storage="xxx_hyoudou_kaiwa.ks"  x="1008"  y="615"  width="86"  height="49"  target="*モザイク解禁2"  _clickable_img="スクリーンショット_2025-06-23_061125.png"  ]
+*kb1
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*hb1"  cond="f.kb1==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*kb1o"  graphic="TK/フェラ.png"  width="74"  height="95"  x="934"  y="252"  _clickable_img=""  name="img_74"  ]
+*hb1
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*tb1"  cond="f.hb1==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*hb1o"  graphic="TH/フェラ.png"  width="74"  height="95"  x="1018"  y="251"  _clickable_img=""  name="img_77"  ]
+*tb1
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*kb2"  cond="f.tb1==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*tb1o"  graphic="TT/フェラ.png"  width="74"  height="95"  x="1102"  y="251"  _clickable_img=""  name="img_80"  ]
+*kb2
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*hb2"  cond="f.kb2==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*kb2o"  graphic="TK/おまけ２.png"  width="74"  height="95"  x="934"  y="359"  _clickable_img=""  name="img_83"  ]
+*hb2
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*tb2"  cond="f.hb2==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*hb2o"  graphic="TH/おまけ.png"  width="74"  height="95"  x="1018"  y="358"  _clickable_img=""  name="img_86"  ]
+*tb2
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*kb3"  cond="f.tb2==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*tb2o"  graphic="TT/おまけ２.png"  width="74"  height="95"  x="1102"  y="359"  _clickable_img=""  name="img_89"  ]
+*kb3
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*hb3"  cond="f.kb3==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*kb3o"  graphic="TK/おまけ.png"  width="74"  height="95"  x="933"  y="467"  _clickable_img=""  name="img_92"  ]
+*hb3
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*tb3"  cond="f.hb3==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*hb3o"  graphic="TH/おまけ２.png"  width="74"  height="95"  x="1018"  y="466"  _clickable_img=""  name="img_95"  ]
+*tb3
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*２停止"  cond="f.tb3==''"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*tb3o"  graphic="TT/おまけ.png"  width="74"  height="95"  x="1103"  y="466"  _clickable_img=""  name="img_98"  ]
+*２停止
+
+[s  ]
+*モザイク解禁2
+
+[cm  ]
+[clickable  storage="xxx_hyoudou_kaiwa.ks"  x="-11"  y="-5"  width="1301"  height="748"  target="*♡戻"  _clickable_img=""  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*♡"  graphic="モザイク解禁2_(1).png"  width="167"  height="78"  x="975"  y="481"  _clickable_img=""  name="img_104"  ]
+[clickable  storage="xxx_hyoudou_kaiwa.ks"  x="1008"  y="615"  width="86"  height="49"  target="*モザイク解禁"  _clickable_img="スクリーンショット_2025-06-23_061125.png"  ]
+*kb4
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*hb4"  cond="f.kb4==0"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*kb4o"  graphic="TK/最中.png"  width="74"  height="95"  x="934"  y="252"  _clickable_img=""  name="img_108"  ]
+*hb4
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*tb4"  cond="f.hb4==0"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*hb4o"  graphic="TH/最中.png"  width="74"  height="95"  x="1018"  y="251"  _clickable_img=""  name="img_111"  ]
+*tb4
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*kb5"  cond="f.tb4==0"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*tb4o"  graphic="TT/最中.png"  width="74"  height="95"  x="1102"  y="251"  _clickable_img=""  name="img_114"  ]
+*kb5
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*hb5"  cond="f.kb5==0"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*kb5o"  graphic="TK/事後.png"  width="74"  height="95"  x="934"  y="359"  _clickable_img=""  name="img_117"  ]
+*hb5
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*tb5"  cond="f.hb5==0"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*hb5o"  graphic="TH/事後.png"  width="74"  height="95"  x="1018"  y="359"  _clickable_img=""  name="img_120"  ]
+*tb5
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*２停止２"  cond="f.tb5==0"  ]
+[button  storage="xxx_hyoudou_kaiwa.ks"  target="*tb5o"  graphic="TT/事後.png"  width="74"  height="95"  x="1102"  y="359"  _clickable_img=""  name="img_58"  ]
+*２停止２
+
+[s  ]
+[mask  time="1000"  effect="fadeIn"  color="0x000000"  ]
+[mask  time="1000"  effect="fadeIn"  color="0x000000"  ]
+[mask  time="1000"  effect="fadeIn"  color="0x000000"  ]
+*kbm1o
+
+[tb_eval  exp="f.kbm1=2"  name="kbm1"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*hbm1o
+
+[tb_eval  exp="f.hbm1=2"  name="hbm1"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*tbm1o
+
+[tb_eval  exp="f.tbm1=2"  name="tbm1"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*kbm2o
+
+[tb_eval  exp="f.kbm2=2"  name="kbm2"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*hbm2o
+
+[tb_eval  exp="f.hbm2=2"  name="hbm2"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*tbm2o
+
+[tb_eval  exp="f.tbm2=2"  name="tbm2"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*kbm3o
+
+[tb_eval  exp="f.kbm3=2"  name="kbm3"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*hbm3o
+
+[tb_eval  exp="f.hbm3=2"  name="hbm3"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*tbm3o
+
+[tb_eval  exp="f.tbm3=2"  name="tbm3"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*kbm4o
+
+[tb_eval  exp="f.kbm4=2"  name="kbm4"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*hbm4o
+
+[tb_eval  exp="f.hbm4=2"  name="hbm4"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*tbm4o
+
+[tb_eval  exp="f.tbm4=2"  name="tbm4"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*kbm5o
+
+[tb_eval  exp="f.kbm5=2"  name="kbm5"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*hbm5o
+
+[tb_eval  exp="f.hbm5=2"  name="hbm5"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*tbm5o
+
+[tb_eval  exp="f.tbm5=2"  name="tbm5"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*kb1o
+
+[tb_eval  exp="f.kb1=2"  name="kb1"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*hb1o
+
+[tb_eval  exp="f.hb1=2"  name="hb1"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*tb1o
+
+[tb_eval  exp="f.tb1=2"  name="tb1"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*kb2o
+
+[tb_eval  exp="f.kb2=2"  name="kb2"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*hb2o
+
+[tb_eval  exp="f.hb2=2"  name="hb2"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*tb2o
+
+[tb_eval  exp="f.tb2=2"  name="tb2"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*kb3o
+
+[tb_eval  exp="f.kb3=2"  name="kb3"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*hb3o
+
+[tb_eval  exp="f.hb3=2"  name="hb3"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*tb3o
+
+[tb_eval  exp="f.tb3=2"  name="tb3"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*kb4o
+
+[tb_eval  exp="f.kb4=2"  name="kb4"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*hb4o
+
+[tb_eval  exp="f.hb4=2"  name="hb4"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*tb4o
+
+[tb_eval  exp="f.tb4=2"  name="tb4"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*kb5o
+
+[tb_eval  exp="f.kb5=2"  name="kb5"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*hb5o
+
+[tb_eval  exp="f.hb5=2"  name="hb5"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+*tb5o
+
+[tb_eval  exp="f.tb5=2"  name="tb5"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*エロ絵変数完了"  cond=""  ]
+[mask  time="1000"  effect="fadeIn"  color="0x000000"  ]
+[mask  time="1000"  effect="fadeIn"  color="0x000000"  ]
+[mask  time="1000"  effect="fadeIn"  color="0x000000"  ]
+*♡選択無し
+
+[chara_mod  name="スマホ"  time="600"  cross="true"  storage="chara/4/無_(1).png"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*進"  ]
+*エロ絵変数完了
+
+[call  storage="sumaho.ks"  target="*エロ絵決定"  ]
+*進
+
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*2"  cond="f.h30==2"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*３"  cond="f.h30==3"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*４"  cond="f.h30==4"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*５"  cond="f.h30==5"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*６"  cond="f.h30==6"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*７"  cond="f.h30==7"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*８"  cond="f.h30==8"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*９"  cond="f.h30==9"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*１０"  cond="f.h30==10"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*１１"  cond="f.h30==11"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*１２"  cond="f.h30==12"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*１３"  cond="f.h30==13"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*１４"  cond="f.h30==14"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*１５"  cond="f.h30==15"  ]
+[jump  storage="xxx_hyoudou_kaiwa.ks"  target="*１６"  cond="f.h30==17"  ]
+*1
+
+[chara_show  name="氷堂柊"  time="1000"  wait="true"  storage="chara/2/通常.png"  width="443"  height="793"  left="391"  top="-53"  reflect="false"  ]
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+...Hey, Hyodo.[p]
+...Nn.[p]
+Are you always on the roof?[p]
+Yeah.[p]
+Do you like it here?[p]
+Not really.[p]
+Then why are you here?[p]
+Because it's quiet.[p]
+Well, not many people come up here, huh.[p]
+That's why it's perfect.[p]
+Does that mean I'm in the way if I come here?[p]
+...Not really.[p]
+Which way is that supposed to be taken?[p]
+I don't really care.[p]
+So, it's okay if I stay?[p]
+Do whatever you want.[p]
+...You really don't seem interested in me at all, do[r]you?[p]
+...Not really.[p]
+And that... which way is that supposed to be taken?[p]
+I don't know. But, I don't mind you talking to me.[p]
+In that case, is it okay if I talk to you sometimes?[p]
+Do as you like.[p]
+Then, I'll be counting on you from now on.[p]
+...Whatever.[p]
+
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.h30=2"  name="h30"  cmd="="  op="t"  val="2"  val_2="undefined"  ]
+[jump  storage="days.ks"  target="*帰り"  ]
+*2
+
+[chara_show  name="氷堂柊"  time="1000"  wait="true"  storage="chara/2/通常.png"  width="443"  height="793"  left="391"  top="-53"  reflect="false"  ]
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+You came again.[p]
+Is it bad that I came?[p]
+...Not bad.[p]
+Right?[p]
+...Don't you have anyone else to talk to?[p]
+Hmm, well, it's not like I have no one, but I don't[r]have many either.[p]
+I see.[p]
+Why?[p]
+...You keep going out of your way to talk to someone[r]like me, so that's what it means, right?[p]
+What do you mean by that...[p]
+...Who knows.[p]
+Are you perhaps not good at talking to people?[p]
+...I'm not good at it, but I don't hate it either.[p]
+That's complicated.[p]
+A hassle.[p]
+
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.h30=3"  name="h30"  cmd="="  op="t"  val="3"  val_2="undefined"  ]
+[jump  storage="days.ks"  target="*帰り"  ]
+*３
+
+[chara_show  name="氷堂柊"  time="1000"  wait="true"  storage="chara/2/通常.png"  width="443"  height="793"  left="391"  top="-53"  reflect="false"  ]
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+
+You're here as usual.[p]
+Nn.[p]
+You come here the moment break starts, don't you?[p]
+...That goes for you too.[p]
+Well, yeah.[p]
+My class is full of noisy guys.[p]
+Is that why you come up here right away?[p]
+Yeah.[p]
+That's unfortunate. Are those guys really that noisy?[p]
+...I've been getting talked to a lot lately, and I'm[r]sick of it.[p]
+Well, they're trying to storm an impregnable fortress,[r]after all.[p]
+......Annoying.[p]
+My bad, I'll buy you a drink, so forgive me.[p]
+...Two.[p]
+Yes, yes...[p]
+
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.h30=4"  name="h30"  cmd="="  op="t"  val="4"  val_2="undefined"  ]
+[tb_eval  exp="f.hbm1開放=1"  name="hbm1開放"  cmd="="  op="t"  val="1"  val_2="undefined"  ]
+[tb_eval  exp="f.更新あり+=1"  name="更新あり"  cmd="+="  op="t"  val="1"  val_2="undefined"  ]
+[jump  storage="days.ks"  target="*帰り"  ]
+*４
+
+[chara_show  name="氷堂柊"  time="1000"  wait="true"  storage="chara/2/通常.png"  width="443"  height="793"  left="391"  top="-53"  reflect="false"  ]
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+Hello.[p]
+...What's with the sudden greeting?[p]
+No, I just realized we haven't really exchanged proper[r]greetings until now.[p]
+Did we?[p]
+Yeah. So, hello.[p]
+......I won't say it.[p]
+Why not?[p]
+Who knows.[p]
+Well, never mind. Changing the subject, can I call you[r]Hyodo now?[p]
+Why are you asking?[p]
+Just because, I feel like I should ask you, Hyodo.[p]
+......You're already calling me that.[p]
+Well, yeah. Is that okay?[p]
+............It's fine.[p]
+...Are you surprisingly weak to pressure?[p]
+...Who knows.[p]
+Maybe Hyodo Castle is unexpectedly fragile.[p]
+...Three.[p]
+You're drinking too much...[p]
+
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.h30=5"  name="h30"  cmd="="  op="t"  val="5"  val_2="undefined"  ]
+[jump  storage="days.ks"  target="*帰り"  ]
+*５
+
+[chara_show  name="氷堂柊"  time="1000"  wait="true"  storage="chara/2/通常.png"  width="443"  height="793"  left="391"  top="-53"  reflect="false"  ]
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+Hey, Hyodo.[p]
+Nn.[p]
+Even so, there's no one here. Was there anyone who came[r]to the roof before I transferred here?[p]
+No one.[p]
+Not even one?[p]
+...Not even one.[p]
+...Seriously? Is this place off-limits or something?[p]
+...I don't know.[p]
+Seriously...[p]
+Seriously.[p]
+Well, but the fact that you've been fine up until now[r]means it's probably okay.[p]
+Nn.[p]
+I mean, I'm the second person on the roof, I feel kind[r]of bad.[p]
+...It's fine if it's just you.[p]
+Is that an honor?[p]
+...Nn.[p]
+
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.h30=6"  name="h30"  cmd="="  op="t"  val="6"  val_2="undefined"  ]
+[jump  storage="days.ks"  target="*帰り"  ]
+*６
+
+[chara_show  name="氷堂柊"  time="1000"  wait="true"  storage="chara/2/通常.png"  width="443"  height="793"  left="391"  top="-53"  reflect="false"  ]
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+Yo.[p]
+...You're late.[p]
+Hm? Me?[p]
+Yeah.[p]
+I was asking the teacher a question. Since I just came[r]to this school recently, there's a lot I don't know.[p]
+I see.[p]
+Anyway, could we exchange RINE contacts?[p]
+...Why?[p]
+No, it's a pain to ask the teacher every single time.[r]If I ask you, I won't have to do that.[p]
+Why me?[p]
+Well... I don't really have anyone else to talk to[r]either. And there aren't many people I can rely on.[p]
+...I don't know.[p]
+Seriously...[p]
+Seriously.[p]
+Well, but the fact that you've been fine up until now[p]
+Nn.[p]
+I mean, I'm the second person on the roof, I feel[r]kind...[p]
+
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.氷堂２０+=1"  name="氷堂２０"  cmd="+="  op="t"  val="1"  val_2="undefined"  ]
+[tb_eval  exp="f.h30=7"  name="h30"  cmd="="  op="t"  val="7"  val_2="undefined"  ]
+[tb_eval  exp="f.hbm2開放=1"  name="hbm2開放"  cmd="="  op="t"  val="1"  val_2="undefined"  ]
+[tb_eval  exp="f.HL=1"  name="HL"  cmd="="  op="t"  val="1"  val_2="undefined"  ]
+[jump  storage="days.ks"  target="*帰り"  ]
+*７
+
+[chara_show  name="氷堂柊"  time="1000"  wait="true"  storage="chara/2/通常.png"  width="443"  height="793"  left="391"  top="-53"  reflect="false"  ]
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+It's fine if it's just you.[p]
+Is that an honor?[p]
+...Nn.[p]
+Yo.[p]
+"……"[p]
+...[p]
+...[p]
+...[p]
+...[p]
+...[p]
+...[p]
+...[p]
+
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.h30=8"  name="h30"  cmd="="  op="t"  val="8"  val_2="undefined"  ]
+[tb_eval  exp="f.HL=1"  name="HL"  cmd="="  op="t"  val="1"  val_2="undefined"  ]
+[jump  storage="days.ks"  target="*帰り"  ]
+*８
+
+[chara_show  name="氷堂柊"  time="1000"  wait="true"  storage="chara/2/通常　にこ.png"  width="1024"  height="1820"  left="391"  top="-53"  reflect="false"  ]
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+...[p]
+...[p]
+They actually reply more often than you'd expect, huh.[p]
+...Coincidence.[p]
+I see... Anyway, let's leave that aside for now. Hyodo[r]seems like the type to chat a lot on RINE.[p]
+Hmm.[p]
+They're probably generating quite a bit of dialogue in[r]their head right now, aren't they?[p]
+…pretty much[p]
+They actually talk more often than you'd expect, huh?[p]
+
+
+[_tb_end_text]
+
+[chara_mod  name="氷堂柊"  time=""  cross="false"  storage="chara/2/通常　話.png"  ]
+[tb_start_text mode=1 ]
+…something incredible. I could only come up with that[r]one sentence[p]
+[_tb_end_text]
+
+[chara_mod  name="氷堂柊"  time=""  cross="false"  storage="chara/2/通常.png"  ]
+[tb_start_text mode=1 ]
+………fufu[p]
+…just now, did you laugh?[p]
+…fufu[p]
+
+
+[_tb_end_text]
+
+[chara_mod  name="氷堂柊"  time=""  cross="false"  storage="chara/2/通常　話.png"  ]
+[tb_start_text mode=1 ]
+…lies... is your first time seeing my smile at me?[p]
+…………fufu[p]
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.h30=9"  name="h30"  cmd="="  op="t"  val="9"  val_2="undefined"  ]
+[jump  storage="days.ks"  target="*帰り"  ]
+*９
+
+[chara_show  name="氷堂柊"  time="1000"  wait="true"  storage="chara/2/通常　にこ.png"  width="1024"  height="1820"  left="391"  top="-53"  reflect="false"  ]
+[chara_mod  name="氷堂柊"  time=""  cross="true"  storage="chara/2/通常　にこ.png"  ]
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+Oi!![p]
+Hey―, does Hyodo-senpai have a moment?[p]
+…he's here, but what is it[p]
+Don't make a scary face. It's not a bad thing[p]
+…I'll listen[p]
+Simply put, I forgot to do my reading reflection essay[r]until tomorrow[p]
+…idiot[p]
+Shut up. So, Hyodo, do you have any spare reading[r]reflection essays?[p]
+No[p]
+…well, that's expected. What should I do now?[p]
+……I can tell you how to quickly finish reading a book[p]
+For real?![p]
+hmm[p]
+
+
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.h30=10"  name="h30"  cmd="="  op="t"  val="10"  val_2="undefined"  ]
+[tb_eval  exp="f.hbm3開放=1"  name="hbm3開放"  cmd="="  op="t"  val="1"  val_2="undefined"  ]
+[tb_eval  exp="f.更新あり+=1"  name="更新あり"  cmd="+="  op="t"  val="1"  val_2="undefined"  ]
+[tb_eval  exp="f.氷堂帰宅=1"  name="氷堂帰宅"  cmd="="  op="t"  val="1"  ]
+[chara_hide  name="氷堂柊"  time=""  wait="false"  pos_mode="false"  ]
+[mask  time="2000"  effect="fadeIn"  color="0x000000"  ]
+[bg  time="0"  method="crossfade"  storage="デート.png"  ]
+[mask_off  time="1000"  effect="fadeOut"  ]
+[wait  time="3000"  ]
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+Then after school![p]
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.デート童貞卒業=1"  name="デート童貞卒業"  cmd="="  op="t"  val="1"  ]
+[jump  storage="days.ks"  target="*帰り"  ]
+*１０
+
+[chara_show  name="氷堂柊"  time="1000"  wait="true"  storage="chara/2/通常　にこ.png"  width="1024"  height="1820"  left="391"  top="-53"  reflect="false"  ]
+[chara_mod  name="氷堂柊"  time=""  cross="true"  storage="chara/2/通常　にこ.png"  ]
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+Let Hyodo choose the book for me.[p]
+Oh![p]
+…that's loud enough. It's saved me before. Thanks to[r]it, I just barely made the deadline for my reading[r]reflection essay[p]
+Right.[p]
+The one you chose for me was actually quite[r]interesting, and I was able to write it without much[r]trouble.[p]
+That is a masterpiece.[p]
+You know a lot about books, Hyodo. You found a few[r]candidates right away. Do you read a lot?[p]
+...Novels, yes.[p]
+I knew it. ...How should I put this? It suits you that[r]you like reading.[p]
+...Is that a compliment?[p]
+Of course it is.[p]
+...I see.[p]
+Tell me another book recommendation sometime.[p]
+Mm.[p]
+
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.h30=11"  name="h30"  cmd="="  op="t"  val="11"  val_2="undefined"  ]
+[tb_eval  exp="f.HL=1"  name="HL"  cmd="="  op="t"  val="1"  val_2="undefined"  ]
+[tb_eval  exp="f.氷堂帰宅=1"  name="氷堂帰宅"  cmd="="  op="t"  val="1"  val_2="undefined"  ]
+[jump  storage="days.ks"  target="*帰り"  ]
+*１１
+
+[chara_show  name="氷堂柊"  time="1000"  wait="true"  storage="chara/2/通常　にこ.png"  width="1024"  height="1820"  left="391"  top="-53"  reflect="false"  ]
+[chara_mod  name="氷堂柊"  time=""  cross="true"  storage="chara/2/通常　にこ.png"  ]
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+Hey, Hyo... Kaede.[p]
+"...Mm?"[p]
+The guy sitting next to me today let out a silent fart,[r]and I'm sure everyone around thinks it was me.[p]
+Gross.[p]
+Which one do you mean? That the fart is gross, or that[r]the guy sitting next to me is a gross person?[p]
+The former.[p]
+I think it's the latter, though.[p]
+......Hey.[p]
+Hm?[p]
+Don't you get bored?[p]
+Of what?[p]
+Talking to me. Don't you get bored?[p]
+Hmm, talking to Kaede...? I don't get bored at all.[p]
+.........You're different, aren't you?[p]
+
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.h30=12"  name="h30"  cmd="="  op="t"  val="12"  val_2="undefined"  ]
+[tb_eval  exp="f.氷堂帰宅=1"  name="氷堂帰宅"  cmd="="  op="t"  val="1"  val_2="undefined"  ]
+[jump  storage="days.ks"  target="*帰り"  ]
+*１２
+
+[chara_show  name="氷堂柊"  time="1000"  wait="true"  storage="chara/2/通常　にこ.png"  width="1024"  height="1820"  left="391"  top="-53"  reflect="false"  ]
+[chara_mod  name="氷堂柊"  time=""  cross="true"  storage="chara/2/通常　にこ.png"  ]
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+Do you know Osamu Dazai?[p]
+Where did that come from? No, I don't know him.[p]
+...The author of the book we bought together before.[p]
+Ah! The person who wrote that book... What about him?[p]
+...A new work is coming out soon.[p]
+Don't you get bored?[p]
+Of what?[p]
+Talking to me.[p]
+Don't you get bored?[p]
+Hmm, talking to Kaede...?[p]
+I don't get bored at all.[p]
+..........[p]
+You're different, aren't you?[p]
+Do you know Osamu Dazai?[p]
+Where did that come from?[p]
+No, I don't know him....[p]
+The author of the book we bought together before.[p]
+Ah![p]
+
+
+[_tb_end_text]
+
+[chara_mod  name="氷堂柊"  time=""  cross="false"  storage="chara/2/通常_t.png"  ]
+[tb_start_text mode=1 ]
+The person who wrote that book...[p]
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.h30=13"  name="h30"  cmd="="  op="t"  val="13"  val_2="undefined"  ]
+[tb_eval  exp="f.hbm4開放=1"  name="hbm4開放"  cmd="="  op="t"  val="1"  val_2="undefined"  ]
+[tb_eval  exp="f.HL=1"  name="HL"  cmd="="  op="t"  val="1"  val_2="undefined"  ]
+[tb_eval  exp="f.氷堂帰宅=1"  name="氷堂帰宅"  cmd="="  op="t"  val="1"  ]
+[jump  storage="days.ks"  target="*帰り"  ]
+*１３
+
+[chara_show  name="氷堂柊"  time="1000"  wait="true"  storage="chara/2/通常　にこ.png"  width="1024"  height="1820"  left="391"  top="-53"  reflect="false"  ]
+[chara_mod  name="氷堂柊"  time=""  cross="true"  storage="chara/2/通常　にこ.png"  ]
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+What about him?...[p]
+A new work is coming out soon.[p]
+Really? Is it coming out soon?[p]
+Soon.[p]
+That sounds exciting.[p]
+Yeah.[p]
+Huh, well whatever. More importantly, Kaede-senpai.[p]
+...Again?[p]
+Could you tell me the scope for the 6th period quiz...?[p]
+...Six juices.[p]
+...Doesn't that number keep going up...?[p]
+
+
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.h30=14"  name="h30"  cmd="="  op="t"  val="14"  val_2="undefined"  ]
+[tb_eval  exp="f.氷堂帰宅=1"  name="氷堂帰宅"  cmd="="  op="t"  val="1"  ]
+[jump  storage="days.ks"  target="*帰り"  ]
+*１４
+
+[chara_show  name="氷堂柊"  time="1000"  wait="true"  storage="chara/2/通常　にこ.png"  width="1024"  height="1820"  left="391"  top="-53"  reflect="false"  ]
+[chara_mod  name="氷堂柊"  time=""  cross="true"  storage="chara/2/通常　にこ.png"  ]
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+Do you have a type, Kaede?[p]
+............What, all of a sudden?[p]
+No, don't pull back like that. I seriously just asked[r]out of curiosity.[p]
+I see... a type, huh.[p]
+Well, I didn't think you were the type to have one,[r]Kaede.[p]
+...Well, it's not that I don't.[p]
+For real!? That's surprising.[p]
+...Yeah.[p]
+So, would you tell me what kind of person that is?[p]
+......What about you?[p]
+Me? I'm simple, my type is pretty much anyone who is[r]kind and cute.[p]
+
+[_tb_end_text]
+
+[chara_mod  name="氷堂柊"  time=""  cross="true"  storage="chara/2/通常.png"  ]
+[tb_start_text mode=1 ]
+............I see.[p]
+So, what about your type, Kaede?[p]
+I don't know.[p]
+Eh...[p]
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.h30=15"  name="h30"  cmd="="  op="t"  val="15"  val_2="undefined"  ]
+[tb_eval  exp="f.氷堂帰宅=1"  name="氷堂帰宅"  cmd="="  op="t"  val="1"  ]
+[jump  storage="days.ks"  target="*帰り"  ]
+*１５
+
+[chara_show  name="氷堂柊"  time="1000"  wait="true"  storage="chara/2/通常　にこ.png"  width="1024"  height="1820"  left="391"  top="-53"  reflect="false"  ]
+[chara_mod  name="氷堂柊"  time=""  cross="true"  storage="chara/2/通常　にこ.png"  ]
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+Ossu![p]
+.........Ossu.[p]
+I always meet you on the roof, Kaede.[p]
+Lately, we meet on the way home too.[p]
+Now that you mention it, that's true.[p]
+Yeah.[p]
+Do you like the roof?[p]
+Lately... I don't dislike it.[p]
+Huh, why is that?[p]
+......Who knows.[p]
+Well, nobody ever comes here anyway.[p]
+...You come here.[p]
+That's true. Am I in the way?[p]
+......You're not in the way.[p]
+That makes me happy.[p]
+...Hey.[p]
+Hmm?[p]
+.........From now on too... um, take care of me.[p]
+Yeah! Count on me! Kaede![p]
+
+[_tb_end_text]
+
+[chara_mod  name="氷堂柊"  time=""  cross="false"  storage="chara/2/通常　話　ｔ.png"  ]
+[wait  time="1000"  ]
+[tb_start_text mode=1 ]
+"...Yeah. ......[emb exp="f.name "]"[p]
+
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.h30=16"  name="h30"  cmd="="  op="t"  val="16"  val_2="undefined"  ]
+[tb_eval  exp="f.hbm5開放=1"  name="hbm5開放"  cmd="="  op="t"  val="1"  val_2="undefined"  ]
+[tb_eval  exp="f.HL=1"  name="HL"  cmd="="  op="t"  val="1"  val_2="undefined"  ]
+[tb_eval  exp="f.氷堂帰宅=1"  name="氷堂帰宅"  cmd="="  op="t"  val="1"  ]
+[jump  storage="days.ks"  target="*帰り"  ]
+*１６
+
+[chara_show  name="氷堂柊"  time="1000"  wait="true"  storage="chara/2/通常　話.png"  width="1024"  height="1820"  left="391"  top="-53"  reflect="false"  ]
+[chara_mod  name="氷堂柊"  time=""  cross="true"  storage="chara/2/通常　にこ.png"  ]
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+I had a fun conversation with Kaede.[p]
+
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.氷堂帰宅=1"  name="氷堂帰宅"  cmd="="  op="t"  val="1"  ]
+[jump  storage="days.ks"  target="*帰り"  ]

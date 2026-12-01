@@ -1,0 +1,110 @@
+[_tb_system_call storage=system/_zzz_kurahasi_yorukaiwa.ks]
+
+[tb_eval  exp="f.KL=0"  name="KL"  cmd="="  op="t"  val="0"  val_2="undefined"  ]
+[chara_mod  name="スマホ"  time="600"  cross="true"  storage="chara/4/line画面_(1).png"  ]
+[jump  storage="zzz_kurahasi_yorukaiwa.ks"  target="*１"  cond="f.倉橋３０==7"  ]
+[jump  storage="zzz_kurahasi_yorukaiwa.ks"  target="*２"  cond="f.倉橋３０==8"  ]
+[jump  storage="zzz_kurahasi_yorukaiwa.ks"  target="*３"  cond="f.倉橋３０==10"  ]
+[jump  storage="zzz_kurahasi_yorukaiwa.ks"  target="*４"  cond="f.倉橋３０==15"  ]
+[tb_eval  exp="f.倉橋３０=17"  name="倉橋３０"  cmd="="  op="t"  val="17"  val_2="undefined"  ]
+[jump  storage="zzz_kurahasi_yorukaiwa.ks"  target="*５"  cond="f.倉橋３０==17"  ]
+*１
+
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+"Good evening, Senpai."[p]
+
+The message is read, but there is no reply.[p]
+
+"Are you asleep?"[p]
+"Good night."[p]
+
+Did she fall asleep...?[p]
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.更新あり+=1"  name="更新あり"  cmd="+="  op="t"  val="1"  val_2="undefined"  ]
+[jump  storage="days.ks"  target="*復帰先"  ]
+*２
+
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+"Once again, I'm sorry I couldn't reply the other[r]day..."[p]
+"It's totally fine! If anything, I'm just grateful that[r]I was able to exchange contact info with you, Senpai!"[p]
+"I'm glad to hear that..."[p]
+"What time do you usually go to bed, Senpai?"[p]
+"Let's see, it varies quite a bit, but I generally go[r]to sleep around 11 o'clock."[p]
+"That's plenty early, but knowing you, Senpai, I[r]thought you went to bed even earlier."[p]
+"Most people tell me that when this topic comes up. Do[r]I really look like the type who goes to bed that[r]early?"[p]
+"You do. I have a strong image of you living a very[r]refined life."[p]
+"I'm actually quite lazy when I'm at home, though..."[p]
+"I'd love to see that so much."[p]
+"That's embarrassing, so no!"[p]
+
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[jump  storage="days.ks"  target="*復帰先"  ]
+*３
+
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+"The cake was very delicious, wasn't it?"[p]
+"It was great! I was even able to drink the coffee[r]since it was with something sweet."[p]
+"It was funny watching you try so hard to drink that coffee, [emb exp="f.name"]-kun."[p]
+"If you drink it a few more times, you'll be able to[r]enjoy it!"[p]
+
+……….[p]
+
+"Senpai?"[p]
+
+The message is read, but there is no reply...[p]
+
+"Did you fall asleep!?"[p]
+"Good night."[p]
+
+She must have fallen asleep again.[p]
+
+
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.更新あり+=1"  name="更新あり"  cmd="+="  op="t"  val="1"  val_2="undefined"  ]
+[jump  storage="days.ks"  target="*復帰先"  ]
+*４
+
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+"Excuse me!"[p]
+"Welcome, [emb exp="f.name"]-kun."[p]
+"This back-and-forth is comforting, isn't it?"[p]
+"I agree."[p]
+"Didn't I say something a bit embarrassing earlier[r]today?"[p]
+"I'm pretty much the same way."[p]
+"Sorry about that..."[p]
+"Not at all. Your words really put my mind at ease, you know? There's absolutely nothing for you to apologize for, [emb exp="f.name"]-kun."[p]
+"Yui-senpai..."[p]
+"Yes?"[p]
+"I'll follow you for the rest of my life!"[p]
+"Is that a confession? lol"[p]
+"You really are a sadist, aren't you...?"[p]
+"I don't know."[p]
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[jump  storage="days.ks"  target="*復帰先"  ]
+*５
+
+[tb_show_message_window  ]
+[tb_start_text mode=1 ]
+"Yui-senpai!!"[p]
+"Are you asleep?"[p]
+"See you at school tomorrow!"[p]
+"Good night."[p]
+
+Senpai goes to bed early as always.[p]
+[_tb_end_text]
+
+[tb_hide_message_window  ]
+[tb_eval  exp="f.更新あり+=1"  name="更新あり"  cmd="+="  op="t"  val="1"  val_2="undefined"  ]
+[jump  storage="days.ks"  target="*復帰先"  ]
