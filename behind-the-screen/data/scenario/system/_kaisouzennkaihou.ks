@@ -1,5 +1,0 @@
-[preload  storage="./data/fgimage/chara/4/開放　スマホ.png"  ]
-[preload  storage="./data/fgimage/chara/4/裏ロード.png"  ]
-[preload  storage="./data/fgimage/default/裏ロード2.png"  ]
-[preload  storage="./data/fgimage/chara/4/daradara_(1).png"  ]
-[return]
